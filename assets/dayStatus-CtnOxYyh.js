@@ -1,0 +1,1 @@
+function e(e){let t=!!e?.lecturer_id,n=!!e?.topic?.trim();return t&&n?`done`:t||n?`partial`:`empty`}var t={empty:`فارغ: لم يُملأ شيء`,partial:`ناقص: ينقص المرشد أو الموضوع`,done:`مكتمل`};export{t as n,e as t};
